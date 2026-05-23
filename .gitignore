@@ -1,0 +1,20 @@
+# Terraform Files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# Private keys and secrets
+*.pem
+.env
+
+# Model weights cache
+models/
+.cache/
+
+# OS/Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
