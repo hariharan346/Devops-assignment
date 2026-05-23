@@ -226,3 +226,4 @@ For a high-traffic production system:
    - Split private subnets across multiple AZs (e.g., `us-east-1a`, `us-east-1b`, `us-east-1c`) to ensure high availability if an AWS zone experiences an outage.
 4. **Model Delivery Optimization**:
    - Cache model weights in a private Amazon S3 bucket within the VPC or mount an Amazon EFS (Elastic File System) volume pre-loaded with the model to minimize boot times.
+# Devops-assignment
